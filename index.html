@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>洗头日记 · 原型预览</title>
+  <link rel="stylesheet" href="./styles/app.css" />
+</head>
+<body class="bg-slate-100">
+  <div class="min-h-screen px-6 py-8">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <h1 class="text-2xl font-semibold text-slate-900">洗头日记 · 高保真原型</h1>
+        <p class="text-sm text-slate-500">极简、优雅、轻柔渐变 · iPhone 15 展示</p>
+      </div>
+      <div class="flex items-center gap-2 text-xs text-slate-500">
+        <span class="badge">HTML + Tailwind</span>
+        <span class="badge">FontAwesome</span>
+      </div>
+    </div>
+
+    <div class="mt-6 flex flex-wrap items-center gap-3 text-sm">
+      <a href="#home" class="badge">首页（日历）</a>
+      <a href="#stats" class="badge">统计</a>
+    </div>
+
+    <div class="mt-8 grid gap-10 xl:grid-cols-3 md:grid-cols-2">
+      <section id="home" class="space-y-3">
+        <h2 class="text-sm font-medium text-slate-700">首页（日历）</h2>
+        <div class="device">
+          <div class="notch"></div>
+          <div class="device-screen">
+            <iframe class="device-iframe" src="home.html" title="home"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section id="stats" class="space-y-3">
+        <h2 class="text-sm font-medium text-slate-700">统计</h2>
+        <div class="device">
+          <div class="notch"></div>
+          <div class="device-screen">
+            <iframe class="device-iframe" src="stats.html" title="stats"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </div>
+</body>
+</html>
