@@ -4,12 +4,13 @@
 :root {
   --primary: #4C7CF3;
   --primary-2: #7AA6FF;
-  --bg: #F7F8FB;
+  --bg: #F3F7FF;
   --text: #111827;
   --muted: #6B7280;
   --accent: #b89fd0;
   --deep: #2b215e;
 }
+
 
 * {
   font-family: 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
@@ -63,8 +64,9 @@ body {
 .screen {
   min-height: 100vh;
   padding: 20px 20px 90px;
-  background: linear-gradient(180deg, #ffffff 0%, #f5f7ff 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #eef4ff 100%);
 }
+
 
 .card {
   border-radius: 20px;

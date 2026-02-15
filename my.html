@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>洗头日记 - 我的</title>
+  <link rel="stylesheet" href="./styles/app.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <div class="screen">
+    <div class="flex items-center justify-between text-xs text-slate-500">
+      <span>9:41</span>
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-signal"></i>
+        <i class="fa-solid fa-wifi"></i>
+        <i class="fa-solid fa-battery-three-quarters"></i>
+      </div>
+    </div>
+
+    <div class="mt-4">
+      <p class="text-xs text-slate-500">个人中心</p>
+      <h1 class="text-2xl font-semibold text-slate-900">我的</h1>
+    </div>
+
+    <div class="mt-4 card p-4 flex items-center justify-between gap-4">
+      <div>
+        <p class="text-xs text-slate-500">都市清爽风</p>
+        <h2 class="mt-1 text-lg font-semibold text-slate-900">优雅自律 · 轻盈发感</h2>
+        <p class="mt-1 text-xs text-slate-400">坚持记录，找到最适合你的节奏</p>
+      </div>
+      <svg class="w-20 h-20" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+        <circle cx="62" cy="36" r="16" fill="#7AA6FF" />
+        <path d="M38 46c6-12 14-18 24-18s18 6 24 18c-6 5-12 8-24 8s-18-3-24-8z" fill="#4C7CF3" />
+        <path d="M28 80c0-18 14-30 34-30s34 12 34 30v14H28V80z" fill="#E3ECFF" />
+        <path d="M44 84h36" stroke="#7AA6FF" stroke-width="4" stroke-linecap="round" />
+      </svg>
+    </div>
+
+    <div class="mt-5 card p-4">
+      <div class="flex items-center gap-3">
+        <span class="flex h-12 w-12 items-center justify-center rounded-full bg-blue-50 text-blue-500">
+          <i class="fa-solid fa-user"></i>
+        </span>
+        <div>
+          <p class="text-sm font-semibold text-slate-900">清爽女孩</p>
+          <p class="mt-1 text-xs text-slate-400">油性头皮 · 细软发质</p>
+        </div>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2 text-xs text-slate-500">
+        <span class="rounded-full border border-slate-200 px-3 py-1">偏好清爽控油</span>
+        <span class="rounded-full border border-slate-200 px-3 py-1">每3天洗一次</span>
+        <span class="rounded-full border border-slate-200 px-3 py-1">热风吹干</span>
+      </div>
+    </div>
+
+    <div class="mt-5 card p-4">
+      <h2 class="text-sm font-semibold text-slate-900">常用洗护</h2>
+      <div class="mt-3 space-y-3 text-sm text-slate-500">
+        <div class="flex items-center justify-between">
+          <span>洗发产品</span>
+          <span class="text-slate-900">清爽去油洗发水</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>护发偏好</span>
+          <span class="text-slate-900">护发素 / 发膜</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>吹干习惯</span>
+          <span class="text-slate-900">5分钟内</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-5 card p-4 glass">
+      <p class="text-sm font-semibold text-slate-900">我的提醒</p>
+      <p class="mt-2 text-sm text-slate-500">若超过3天未洗头，将优先提醒补记。</p>
+    </div>
+  </div>
+
+  <div class="bottom-nav">
+    <div class="flex items-center justify-between text-xs text-slate-500">
+      <div class="flex flex-1 flex-col items-center">
+        <i class="fa-solid fa-calendar"></i>
+        <span class="mt-1">首页</span>
+      </div>
+      <div class="flex flex-1 flex-col items-center">
+        <i class="fa-solid fa-chart-simple"></i>
+        <span class="mt-1">统计</span>
+      </div>
+      <div class="flex flex-1 flex-col items-center text-blue-500">
+        <i class="fa-solid fa-user"></i>
+        <span class="mt-1">我的</span>
+      </div>
+    </div>
+    <div class="home-indicator"></div>
+  </div>
+</body>
+</html>
